@@ -1,39 +1,21 @@
 const experiences = [
   {
-    period: "2022 — Present",
-    role: "Senior Frontend Engineer",
-    company: "Tech Innovators Inc.",
+    period: "July 2025 — September 2025",
+    role: "Frontend Engineer (SIWES Intern)",
+    company: "Health Station",
     description:
-      "Leading frontend architecture for a suite of fintech products. Implemented micro-frontend architecture, reduced bundle size by 40%, and mentored a team of 5 developers.",
-    technologies: ["React", "TypeScript", "Next.js", "GraphQL"],
+      "Developed responsive user interfaces using React and modern CSS frameworks. Integrated backend APIs into frontend components, improved UI consistency and responsiveness, and built reusable components to enhance maintainability and scalability.",
+    technologies: ["React", "JavaScript", "Tailwind CSS", "Git"],
+    current: false,
+  },
+  {
+    period: "2024 — Present",
+    role: "Frontend Developer",
+    company: "Personal Projects",
+    description:
+      "Designed and built multiple frontend projects including a personal portfolio, authentication interfaces, and task management applications. Focused on responsive design, clean component architecture, and user-friendly interactions.",
+    technologies: ["HTML", "CSS", "JavaScript", "React"],
     current: true,
-  },
-  {
-    period: "2020 — 2022",
-    role: "Frontend Engineer",
-    company: "Digital Solutions Co.",
-    description:
-      "Built and maintained multiple React applications for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-    technologies: ["React", "Redux", "Jest", "Cypress"],
-    current: false,
-  },
-  {
-    period: "2019 — 2020",
-    role: "Junior Developer",
-    company: "StartUp Labs",
-    description:
-      "Contributed to the development of a SaaS platform from MVP to production. Collaborated with designers to implement pixel-perfect UI components.",
-    technologies: ["React", "Node.js", "MongoDB", "AWS"],
-    current: false,
-  },
-  {
-    period: "2018 — 2019",
-    role: "Freelance Developer",
-    company: "Self-Employed",
-    description:
-      "Delivered custom web solutions for small businesses and startups. Built 15+ websites and applications, handling everything from design to deployment.",
-    technologies: ["JavaScript", "PHP", "WordPress", "MySQL"],
-    current: false,
   },
 ];
 
@@ -42,7 +24,7 @@ export const Experience = () => {
     <section id="experience" className="py-32 relative overflow-hidden">
       <div
         className="absolute top-1/2 left-1/4 w-96
-       h-96 bg-primary/5 rounded-full blur-3xl -translate-y-1/2"
+        h-96 bg-primary/5 rounded-full blur-3xl -translate-y-1/2"
       />
 
       <div className="container mx-auto px-6 relative z-10">
@@ -50,28 +32,29 @@ export const Experience = () => {
         <div className="max-w-3xl mb-16">
           <span
             className="text-secondary-foreground text-sm
-           font-medium tracking-wider uppercase animate-fade-in"
+            font-medium tracking-wider uppercase animate-fade-in"
           >
             Career Journey
           </span>
           <h2
             className="text-4xl md:text-5xl font-bold
-           mt-4 mb-6 animate-fade-in animation-delay-100
+            mt-4 mb-6 animate-fade-in animation-delay-100
             text-secondary-foreground"
           >
             Experience that{" "}
             <span className="font-serif italic font-normal text-white">
               {" "}
-              speaks volumes.
+              reflects growth.
             </span>
           </h2>
 
           <p
             className="text-muted-foreground
-           animate-fade-in animation-delay-200"
+            animate-fade-in animation-delay-200"
           >
-            A timeline of my professional growth, from curious beginner to
-            senior engineer leading teams and building products at scale.
+            A snapshot of my journey into frontend development, from building
+            personal projects to gaining hands-on industry experience during my
+            SIWES internship.
           </p>
         </div>
 
@@ -102,9 +85,7 @@ export const Experience = () => {
                       : "md:col-start-2 md:pl-16"
                   }`}
                 >
-                  <div
-                    className={`glass p-6 rounded-2xl border border-primary/30 hover:border-primary/50 transition-all duration-500`}
-                  >
+                  <div className="glass p-6 rounded-2xl border border-primary/30 hover:border-primary/50 transition-all duration-500">
                     <span className="text-sm text-primary font-medium">
                       {exp.period}
                     </span>

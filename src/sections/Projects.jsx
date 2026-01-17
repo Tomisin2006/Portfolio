@@ -1,50 +1,52 @@
 import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
+
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "Personal Portfolio Website",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
+      "A responsive personal portfolio website built to showcase projects, skills, and experience with a strong focus on accessibility and cross-device compatibility.",
     image: "/projects/project1.png",
-    tags: ["React", "Typescript", "NodeJS"],
+    tags: ["HTML", "CSS", "JavaScript"],
     link: "#",
-    github: "#",
+    github: "https://github.com/Tomisin2006",
   },
   {
-    title: "E-Commerce Platform",
+    title: "Login Authentication UI",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
+      "An interactive login interface built with React, featuring clean UI states, smooth interactions, and scalable state management.",
     image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
+    tags: ["React", "Redux", "Zustand", "Vite"],
     link: "#",
-    github: "#",
+    github: "https://github.com/Tomisin2006",
   },
   {
-    title: "AI Writing Assistant",
+    title: "To-Do List Application (JavaScript)",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
+      "A task management application with add, edit, and delete functionality, localStorage persistence, and simple UI animations.",
     image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
+    tags: ["HTML", "CSS", "JavaScript"],
     link: "#",
-    github: "#",
+    github: "https://github.com/Tomisin2006",
   },
   {
-    title: "Project Management Tool",
-    description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
-    image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
-    link: "#",
-    github: "#",
+   title: "Product Management App (React)",
+description:
+  "A React-based product application featuring user authentication, product listing, and cart functionality, with global state management handled using Zustand for a smooth and scalable user experience.",
+image: "/projects/project4.png",
+tags: ["React", "JavaScript", "Zustand"],
+link: "#",
+github: "https://github.com/Tomisin2006",
   },
 ];
 
 export const Projects = () => {
   return (
     <section id="projects" className="py-32 relative overflow-hidden">
-      {/* Bg glows */}
+      {/* Background glows */}
       <div className="absolute top-1/4 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 left-0 w-64 h-64 bg-highlight/5 rounded-full blur-3xl" />
+
       <div className="container mx-auto px-6 relative z-10">
         {/* Section Header */}
         <div className="text-center mx-auto max-w-3xl mb-16">
@@ -59,8 +61,8 @@ export const Projects = () => {
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            A selection of my recent work, from complex web applications to
-            innovative tools that solve real-world problems.
+            A selection of my recent work, focused on building clean,
+            user-friendly interfaces and real-world frontend solutions.
           </p>
         </div>
 
@@ -79,21 +81,22 @@ export const Projects = () => {
                   alt={project.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <div
-                  className="absolute inset-0 
-                bg-gradient-to-t from-card via-card/50
-                 to-transparent opacity-60"
-                />
+                <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent opacity-60" />
+
                 {/* Overlay Links */}
                 <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   <a
                     href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
                     <ArrowUpRight className="w-5 h-5" />
                   </a>
                   <a
                     href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
                     <Github className="w-5 h-5" />
@@ -108,10 +111,8 @@ export const Projects = () => {
                     {project.title}
                   </h3>
                   <ArrowUpRight
-                    className="w-5 h-5 
-                  text-muted-foreground group-hover:text-primary
-                   group-hover:translate-x-1 
-                   group-hover:-translate-y-1 transition-all"
+                    className="w-5 h-5 text-muted-foreground group-hover:text-primary 
+                    group-hover:translate-x-1 group-hover:-translate-y-1 transition-all"
                   />
                 </div>
                 <p className="text-muted-foreground text-sm">
@@ -121,7 +122,9 @@ export const Projects = () => {
                   {project.tags.map((tag, tagIdx) => (
                     <span
                       key={tagIdx}
-                      className="px-4 py-1.5 rounded-full bg-surface text-xs font-medium border border-border/50 text-muted-foreground hover:border-primary/50 hover:text-primary transition-all duration-300"
+                      className="px-4 py-1.5 rounded-full bg-surface text-xs font-medium 
+                      border border-border/50 text-muted-foreground 
+                      hover:border-primary/50 hover:text-primary transition-all duration-300"
                     >
                       {tag}
                     </span>
@@ -134,10 +137,16 @@ export const Projects = () => {
 
         {/* View All CTA */}
         <div className="text-center mt-12 animate-fade-in animation-delay-500">
-          <AnimatedBorderButton>
-            View All Projects
-            <ArrowUpRight className="w-5 h-5" />
-          </AnimatedBorderButton>
+          <a
+            href="https://github.com/Tomisin2006"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <AnimatedBorderButton>
+              View All Projects
+              <ArrowUpRight className="w-5 h-5" />
+            </AnimatedBorderButton>
+          </a>
         </div>
       </div>
     </section>
